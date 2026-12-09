@@ -60,6 +60,7 @@
         <div class="title--h5"><small>{{ 'page.product.by' | trans }}</small> <span itemprop="brand">{{ brand }}</span></div>
     {% endif %}
     <small>{{ 'product.attribute.sku' | trans }}: <span itemprop="sku">{{ sku }}</span></small>
+    {% widget 'CustomerItemNumberProductWidget' args [data.product] only %}{% endwidget %}
 
     <hr>
 
